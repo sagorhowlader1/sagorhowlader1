@@ -62,12 +62,4 @@ I'm a beginner Web Developer and CSE student. Currently, I'm Student Full Stack 
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagorhowlader1&" alt="sagorhowlader1" /></p>
 
-
-## 🐍 GitHub Contribution Snake
-
-![GitHub Snake](https://raw.githubusercontent.com/sagorhowlader1/sagorhowlader1/output/github-snake.svg)
-
-![GitHub Snake Dark](https://raw.githubusercontent.com/sagorhowlader1/sagorhowlader1/output/github-snake-dark.svg)
-
-
 ![Profile views](https://komarev.com/ghpvc/?username=sagorhowlader1)
